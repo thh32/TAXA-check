@@ -2,7 +2,9 @@
 
 # TAXA-check
 TAXA-check: a browser extension for navigating changing prokaryotic nomenclature
-
+> [!WARNING]
+>  **TAXA-check is designed for Google Chrome**
+> 
 TAXA-check highlights prokaryotic names in your web browser, providing information if a name has been reclassified or another name is recommended for medical use (present on the 'List of Recommended Names for bacteria of medical importance' (LoRN)).
 
 ![til](./LPSN-example.gif)
