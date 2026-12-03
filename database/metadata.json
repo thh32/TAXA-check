@@ -1,9 +1,9 @@
 {
-  "written_names": 49471,
-  "lpsn_records": 21396,
-  "seqcode_records": 48461,
-  "superseded_records": 4708,
+  "written_names": 49463,
+  "lpsn_records": 21395,
+  "seqcode_records": 48454,
+  "superseded_records": 4707,
   "unresolved_superseded_records": 108,
-  "database_version": "2026.11.04",
-  "database_published_at": "2026-11-05T01:41:42.372812+00:00"
+  "database_version": "2026.12.02",
+  "database_published_at": "2026-12-02T09:35:38.900411+00:00"
 }
