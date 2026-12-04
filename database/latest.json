@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "database_version": "2026.12.02",
-  "created_at": "2026-12-02T09:35:38.900411+00:00",
+  "database_version": "2026.12.03",
+  "created_at": "2026-12-04T02:49:15.726878+00:00",
   "names_url": "https://raw.githubusercontent.com/thh32/TAXA-check/main/database/names.json",
   "epithets_url": "https://raw.githubusercontent.com/thh32/TAXA-check/main/database/epithets.json",
   "metadata_url": "https://raw.githubusercontent.com/thh32/TAXA-check/main/database/metadata.json",
-  "names_sha256": "07eeea4896bbf849036b204b9e697cbb465f9837f15d57a38ab30110953fd39b",
-  "epithets_sha256": "37f57ea0b9db0141c0222930f9b99ffd1f65936c6f6735f0796f3b58e6fe6d28",
-  "metadata_sha256": "0fd5bb0b98424121349d1a82dd5b9f472d88b6dd772b44345304f0288517c18e",
-  "written_names": 49463,
-  "epithet_entries": 15690
+  "names_sha256": "f65eda856dd54d6ef4b60372b1ead4bb4890f50dcaa912a3321e17012a6d8d53",
+  "epithets_sha256": "2986023ed785b13f345d54db33b621262f530ef89c28568f180252946611532b",
+  "metadata_sha256": "353c49fb242741a4ee065a24e665bee531ce089e3830b8f09d96e256cffdb62a",
+  "written_names": 49537,
+  "epithet_entries": 15708
 }
