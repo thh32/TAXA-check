@@ -23,10 +23,15 @@ TAXA-check provides information for a name using both of these codes, letting yo
 2. Unzip the package
 3. On Chrome, click on 'Manage Extensions'
 4. Enable Developer mode
-5. Select 'Load unpacked' and select the unzipped `TAXA-check` folder
+5. Select 'Load unpacked' and select the unzipped `TAXA-check` folder (if downloading the release, load the 'extension' folder)
 
 ## Usage
 Once installed, you can click on the extension and click to activate, or turn off, scanning, along with the LoRN highlighting option.
 
 ![description](./Once-installed.png)
 
+
+## Acknowledgements
+A big thanks to Charlie Pauvert, with whom discussions stimulated this project and led to the initial idea.
+
+Claude was used to assist in generating the code for this project.
